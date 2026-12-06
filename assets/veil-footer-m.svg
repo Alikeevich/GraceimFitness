@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 130" preserveAspectRatio="xMidYMax slice">
+  <defs>
+    <linearGradient id="g0" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b52c43"/><stop offset="1" stop-color="#5c0d1a"/></linearGradient>
+    <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9a1f33"/><stop offset="1" stop-color="#4a0b15"/></linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#57101d"/><stop offset="1" stop-color="#3b1219"/></linearGradient>
+    <clipPath id="c"><path d="M0.0 45.5C65.0 45.5 130.0 32.5 195.0 32.5C260.0 32.5 325.0 45.5 390.0 45.5L390 130L0 130Z"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+  <path d="M0.0 45.5C65.0 45.5 130.0 32.5 195.0 32.5C260.0 32.5 325.0 45.5 390.0 45.5L390 130L0 130Z" fill="url(#g0)"/>
+  <path d="M0.0 51.4C65.0 51.4 130.0 38.3 195.0 38.3C260.0 38.3 325.0 51.4 390.0 51.4" fill="none" stroke="#d8707f" stroke-width="31.2" stroke-linecap="round" opacity="0.022"/>
+    <path d="M0.0 51.4C65.0 51.4 130.0 38.3 195.0 38.3C260.0 38.3 325.0 51.4 390.0 51.4" fill="none" stroke="#d8707f" stroke-width="28.1" stroke-linecap="round" opacity="0.022"/>
+    <path d="M0.0 51.4C65.0 51.4 130.0 38.3 195.0 38.3C260.0 38.3 325.0 51.4 390.0 51.4" fill="none" stroke="#d8707f" stroke-width="25.0" stroke-linecap="round" opacity="0.022"/>
+    <path d="M0.0 51.4C65.0 51.4 130.0 38.3 195.0 38.3C260.0 38.3 325.0 51.4 390.0 51.4" fill="none" stroke="#d8707f" stroke-width="21.8" stroke-linecap="round" opacity="0.022"/>
+    <path d="M0.0 51.4C65.0 51.4 130.0 38.3 195.0 38.3C260.0 38.3 325.0 51.4 390.0 51.4" fill="none" stroke="#d8707f" stroke-width="18.7" stroke-linecap="round" opacity="0.022"/>
+    <path d="M0.0 51.4C65.0 51.4 130.0 38.3 195.0 38.3C260.0 38.3 325.0 51.4 390.0 51.4" fill="none" stroke="#d8707f" stroke-width="15.6" stroke-linecap="round" opacity="0.022"/>
+    <path d="M0.0 51.4C65.0 51.4 130.0 38.3 195.0 38.3C260.0 38.3 325.0 51.4 390.0 51.4" fill="none" stroke="#d8707f" stroke-width="12.5" stroke-linecap="round" opacity="0.022"/>
+    <path d="M0.0 51.4C65.0 51.4 130.0 38.3 195.0 38.3C260.0 38.3 325.0 51.4 390.0 51.4" fill="none" stroke="#d8707f" stroke-width="9.4" stroke-linecap="round" opacity="0.022"/>
+    <path d="M0.0 51.4C65.0 51.4 130.0 38.3 195.0 38.3C260.0 38.3 325.0 51.4 390.0 51.4" fill="none" stroke="#d8707f" stroke-width="6.2" stroke-linecap="round" opacity="0.022"/>
+    <path d="M0.0 51.4C65.0 51.4 130.0 38.3 195.0 38.3C260.0 38.3 325.0 51.4 390.0 51.4" fill="none" stroke="#d8707f" stroke-width="3.1" stroke-linecap="round" opacity="0.022"/>
+  <path d="M0.0 86.7C65.0 86.7 130.0 56.3 195.0 56.3C260.0 56.3 325.0 86.7 390.0 86.7" fill="none" stroke="#2a0409" stroke-width="28.6" stroke-linecap="round" opacity="0.088"/>
+    <path d="M0.0 86.7C65.0 86.7 130.0 56.3 195.0 56.3C260.0 56.3 325.0 86.7 390.0 86.7" fill="none" stroke="#2a0409" stroke-width="25.7" stroke-linecap="round" opacity="0.088"/>
+    <path d="M0.0 86.7C65.0 86.7 130.0 56.3 195.0 56.3C260.0 56.3 325.0 86.7 390.0 86.7" fill="none" stroke="#2a0409" stroke-width="22.9" stroke-linecap="round" opacity="0.088"/>
+    <path d="M0.0 86.7C65.0 86.7 130.0 56.3 195.0 56.3C260.0 56.3 325.0 86.7 390.0 86.7" fill="none" stroke="#2a0409" stroke-width="20.0" stroke-linecap="round" opacity="0.088"/>
+    <path d="M0.0 86.7C65.0 86.7 130.0 56.3 195.0 56.3C260.0 56.3 325.0 86.7 390.0 86.7" fill="none" stroke="#2a0409" stroke-width="17.2" stroke-linecap="round" opacity="0.088"/>
+    <path d="M0.0 86.7C65.0 86.7 130.0 56.3 195.0 56.3C260.0 56.3 325.0 86.7 390.0 86.7" fill="none" stroke="#2a0409" stroke-width="14.3" stroke-linecap="round" opacity="0.088"/>
+    <path d="M0.0 86.7C65.0 86.7 130.0 56.3 195.0 56.3C260.0 56.3 325.0 86.7 390.0 86.7" fill="none" stroke="#2a0409" stroke-width="11.4" stroke-linecap="round" opacity="0.088"/>
+    <path d="M0.0 86.7C65.0 86.7 130.0 56.3 195.0 56.3C260.0 56.3 325.0 86.7 390.0 86.7" fill="none" stroke="#2a0409" stroke-width="8.6" stroke-linecap="round" opacity="0.088"/>
+    <path d="M0.0 86.7C65.0 86.7 130.0 56.3 195.0 56.3C260.0 56.3 325.0 86.7 390.0 86.7" fill="none" stroke="#2a0409" stroke-width="5.7" stroke-linecap="round" opacity="0.088"/>
+    <path d="M0.0 86.7C65.0 86.7 130.0 56.3 195.0 56.3C260.0 56.3 325.0 86.7 390.0 86.7" fill="none" stroke="#2a0409" stroke-width="2.9" stroke-linecap="round" opacity="0.088"/>
+  <path d="M0.0 86.7C65.0 86.7 130.0 56.3 195.0 56.3C260.0 56.3 325.0 86.7 390.0 86.7L390 130L0 130Z" fill="url(#g1)"/>
+  <path d="M0.0 92.5C65.0 92.5 130.0 62.2 195.0 62.2C260.0 62.2 325.0 92.5 390.0 92.5" fill="none" stroke="#d8707f" stroke-width="31.2" stroke-linecap="round" opacity="0.014"/>
+    <path d="M0.0 92.5C65.0 92.5 130.0 62.2 195.0 62.2C260.0 62.2 325.0 92.5 390.0 92.5" fill="none" stroke="#d8707f" stroke-width="28.1" stroke-linecap="round" opacity="0.014"/>
+    <path d="M0.0 92.5C65.0 92.5 130.0 62.2 195.0 62.2C260.0 62.2 325.0 92.5 390.0 92.5" fill="none" stroke="#d8707f" stroke-width="25.0" stroke-linecap="round" opacity="0.014"/>
+    <path d="M0.0 92.5C65.0 92.5 130.0 62.2 195.0 62.2C260.0 62.2 325.0 92.5 390.0 92.5" fill="none" stroke="#d8707f" stroke-width="21.8" stroke-linecap="round" opacity="0.014"/>
+    <path d="M0.0 92.5C65.0 92.5 130.0 62.2 195.0 62.2C260.0 62.2 325.0 92.5 390.0 92.5" fill="none" stroke="#d8707f" stroke-width="18.7" stroke-linecap="round" opacity="0.014"/>
+    <path d="M0.0 92.5C65.0 92.5 130.0 62.2 195.0 62.2C260.0 62.2 325.0 92.5 390.0 92.5" fill="none" stroke="#d8707f" stroke-width="15.6" stroke-linecap="round" opacity="0.014"/>
+    <path d="M0.0 92.5C65.0 92.5 130.0 62.2 195.0 62.2C260.0 62.2 325.0 92.5 390.0 92.5" fill="none" stroke="#d8707f" stroke-width="12.5" stroke-linecap="round" opacity="0.014"/>
+    <path d="M0.0 92.5C65.0 92.5 130.0 62.2 195.0 62.2C260.0 62.2 325.0 92.5 390.0 92.5" fill="none" stroke="#d8707f" stroke-width="9.4" stroke-linecap="round" opacity="0.014"/>
+    <path d="M0.0 92.5C65.0 92.5 130.0 62.2 195.0 62.2C260.0 62.2 325.0 92.5 390.0 92.5" fill="none" stroke="#d8707f" stroke-width="6.2" stroke-linecap="round" opacity="0.014"/>
+    <path d="M0.0 92.5C65.0 92.5 130.0 62.2 195.0 62.2C260.0 62.2 325.0 92.5 390.0 92.5" fill="none" stroke="#d8707f" stroke-width="3.1" stroke-linecap="round" opacity="0.014"/>
+  <path d="M0.0 95.7C65.0 95.7 130.0 112.3 195.0 112.3C260.0 112.3 325.0 95.7 390.0 95.7" fill="none" stroke="#2a0409" stroke-width="28.6" stroke-linecap="round" opacity="0.088"/>
+    <path d="M0.0 95.7C65.0 95.7 130.0 112.3 195.0 112.3C260.0 112.3 325.0 95.7 390.0 95.7" fill="none" stroke="#2a0409" stroke-width="25.7" stroke-linecap="round" opacity="0.088"/>
+    <path d="M0.0 95.7C65.0 95.7 130.0 112.3 195.0 112.3C260.0 112.3 325.0 95.7 390.0 95.7" fill="none" stroke="#2a0409" stroke-width="22.9" stroke-linecap="round" opacity="0.088"/>
+    <path d="M0.0 95.7C65.0 95.7 130.0 112.3 195.0 112.3C260.0 112.3 325.0 95.7 390.0 95.7" fill="none" stroke="#2a0409" stroke-width="20.0" stroke-linecap="round" opacity="0.088"/>
+    <path d="M0.0 95.7C65.0 95.7 130.0 112.3 195.0 112.3C260.0 112.3 325.0 95.7 390.0 95.7" fill="none" stroke="#2a0409" stroke-width="17.2" stroke-linecap="round" opacity="0.088"/>
+    <path d="M0.0 95.7C65.0 95.7 130.0 112.3 195.0 112.3C260.0 112.3 325.0 95.7 390.0 95.7" fill="none" stroke="#2a0409" stroke-width="14.3" stroke-linecap="round" opacity="0.088"/>
+    <path d="M0.0 95.7C65.0 95.7 130.0 112.3 195.0 112.3C260.0 112.3 325.0 95.7 390.0 95.7" fill="none" stroke="#2a0409" stroke-width="11.4" stroke-linecap="round" opacity="0.088"/>
+    <path d="M0.0 95.7C65.0 95.7 130.0 112.3 195.0 112.3C260.0 112.3 325.0 95.7 390.0 95.7" fill="none" stroke="#2a0409" stroke-width="8.6" stroke-linecap="round" opacity="0.088"/>
+    <path d="M0.0 95.7C65.0 95.7 130.0 112.3 195.0 112.3C260.0 112.3 325.0 95.7 390.0 95.7" fill="none" stroke="#2a0409" stroke-width="5.7" stroke-linecap="round" opacity="0.088"/>
+    <path d="M0.0 95.7C65.0 95.7 130.0 112.3 195.0 112.3C260.0 112.3 325.0 95.7 390.0 95.7" fill="none" stroke="#2a0409" stroke-width="2.9" stroke-linecap="round" opacity="0.088"/>
+  <path d="M0.0 95.7C65.0 95.7 130.0 112.3 195.0 112.3C260.0 112.3 325.0 95.7 390.0 95.7L390 130L0 130Z" fill="url(#g2)"/>
+  <rect y="128" width="390" height="2" fill="#3b1219"/>
+  </g>
+</svg>

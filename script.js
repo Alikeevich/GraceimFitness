@@ -19,37 +19,47 @@ const CONFIG = {
 const CHOOSER = {
   body: {
     title: 'Камасутра LOVE-FIT',
-    text: 'Групповые тренировки под музыку: подвижность таза, гибкость, пластика и выносливость. Интимная гимнастика уже внутри каждой тренировки.',
+    text: 'Женский фитнес под музыку в группе, с элементами камасутры.',
     price: 'от 40 000 ₸ за 8 занятий',
     href: 'lovefit.html',
+    img: 'lovefit.jpg',
+    points: ['Подвижный таз и гибкая спина', 'Пластика и выносливость', 'Интимная гимнастика в каждой тренировке'],
     wa: 'Здравствуйте, Назина! Хочу прийти на тренировку Камасутра LOVE-FIT',
   },
   sensual: {
     title: '«Чувственная»',
-    text: '8 встреч о женственности, желаниях, границах и искусстве близости. Телесные практики и психологическая работа в женском кругу.',
+    text: 'Программа о женственности, желаниях и искусстве близости.',
     price: 'от 120 000 ₸ за 8 встреч',
     href: 'chuvstvennaya.html',
+    img: 'chuvstvennaya.jpg',
+    points: ['8 встреч в женском кругу', 'Телесные практики и работа с психологом', 'Желания, границы, близость'],
     wa: 'Здравствуйте, Назина! Хочу узнать о программе «Чувственная»',
   },
   health: {
     title: 'Интимная гимнастика',
-    text: 'Осознанная работа с мышцами тазового дна, дыханием и диафрагмой. При жалобах — сначала консультация гинеколога.',
+    text: 'Осознанная работа с мышцами тазового дна, один на один или курсом.',
     price: 'от 30 000 ₸ за занятие',
     href: 'intimate.html',
+    img: 'intimate.jpg',
+    points: ['Чувствовать мышцы тазового дна и управлять ими', 'Дыхание и диафрагма', 'При жалобах — сначала гинеколог'],
     wa: 'Здравствуйте, Назина! Хочу узнать об интимной гимнастике',
   },
   inner: {
     title: 'Психология',
-    text: 'Консультации КПТ-психолога: измена, треугольники, зависимость от отношений, самооценка и внутренняя опора.',
+    text: 'Консультации КПТ-психолога один на один.',
     price: 'от 20 000 ₸ за час',
     href: 'psychology.html',
+    img: 'psychology.jpg',
+    points: ['Отношения, измена, треугольники', 'Самооценка и внутренняя опора', 'Встреча на час или на три часа'],
     wa: 'Здравствуйте, Назина! Хочу записаться на психологическую консультацию',
   },
   career: {
     title: 'Обучение тренеров',
-    text: 'Авторская методика Kamasutra Fitness, женское здоровье, психология и запуск своей практики. 6 недель, онлайн или офлайн.',
+    text: 'Авторская методика Kamasutra Fitness и запуск своей практики.',
     price: 'от 1 500 000 ₸',
     href: 'training.html',
+    img: 'training.jpg',
+    points: ['6 недель, онлайн или офлайн', 'Женское здоровье и психология клиенток', 'Сертификат по окончании'],
     wa: 'Здравствуйте, Назина! Хочу узнать об обучении на тренера',
   },
 };
@@ -132,6 +142,17 @@ if (chooser) {
     });
     $('#chooserTitle').textContent = c.title;
     $('#chooserText').textContent = c.text;
+    const img = $('#chooserImg');
+    if (img && !img.src.endsWith(c.img)) {
+      img.src = `assets/photos/${c.img}`;
+      img.style.animation = 'none'; void img.offsetWidth; img.style.animation = '';
+    }
+    $('#chooserPoints').replaceChildren(...c.points.map((t) => {
+      const li = el('li');
+      li.innerHTML = '<svg aria-hidden="true"><use href="#i-check"/></svg>';
+      li.append(el('span', '', t));
+      return li;
+    }));
     $('#chooserPrice').textContent = c.price;
     $('#chooserMore').href = c.href;
     const wa = $('#chooserWa');
@@ -162,43 +183,45 @@ const shot = $('#shot');
 const shotImgs = $('#shotImgs');
 
 function openShot(r) {
-  shotImgs.replaceChildren(...r.shots.map((name, i) => {
+  const head = el('div', 'shot__text');
+  head.append(el('p', 'review__tag', r.tag));
+  head.append(el('p', 'shot__full', r.text));
+  if (r.note) head.append(el('p', 'review__note', r.note));
+  head.append(el('p', 'review__who', r.name));
+  const imgs = r.shots.map((name, i) => {
     const img = el('img');
     img.src = `assets/reviews/rv-${name}.jpg`;
     img.alt = `Скриншот отзыва${r.shots.length > 1 ? `, часть ${i + 1}` : ''}`;
     img.loading = 'lazy';
     return img;
-  }));
+  });
+  shotImgs.replaceChildren(head, el('p', 'shot__label', 'Скриншот из чата'), ...imgs);
   shot.showModal();
   shot.scrollTop = 0;
 }
 $('#shotClose').addEventListener('click', () => shot.close());
 shot.addEventListener('click', (e) => { if (e.target === shot) shot.close(); });
 
+// Короткая цитата на карточке: поле quote, а если его нет — начало текста
+const shortQuote = (r) => {
+  if (r.quote) return r.quote;
+  const t = r.text.split('\n')[0];
+  return t.length > 160 ? t.slice(0, t.lastIndexOf(' ', 150)) + '…' : t;
+};
+
 function reviewCard(r) {
   const card = el('article', 'review');
-  card.append(el('p', 'card__tag', r.tag));
-  const text = el('p', 'review__text', r.text);
-  card.append(text);
-  if (r.note) card.append(el('p', 'review__note', r.note));
+  card.append(el('p', 'review__tag', r.tag));
+  card.append(el('blockquote', 'review__quote', shortQuote(r)));
   const foot = el('div', 'review__foot');
-  foot.append(el('span', 'review__who', r.name));
-  const actions = el('div', 'review__actions');
-  const more = el('button', 'review__link', 'Читать полностью');
+  const [who, sub] = r.name.split(' · ');
+  const name = el('p', 'review__who', who);
+  if (sub) name.append(el('span', '', sub));
+  const more = el('button', 'review__link', 'Читать целиком →');
   more.type = 'button';
-  more.hidden = true;
-  more.addEventListener('click', () => {
-    const open = card.classList.toggle('is-open');
-    more.textContent = open ? 'Свернуть' : 'Читать полностью';
-  });
-  const orig = el('button', 'review__link', 'Скриншот');
-  orig.type = 'button';
-  orig.addEventListener('click', () => openShot(r));
-  actions.append(more, orig);
-  foot.append(actions);
+  more.addEventListener('click', () => openShot(r));
+  foot.append(name, more);
   card.append(foot);
-  card._more = more;
-  card._text = text;
   return card;
 }
 
@@ -212,12 +235,33 @@ $$('[data-reviews]').forEach((list) => {
   const render = () => {
     const items = REVIEWS.filter((r) => type === 'all' || r.type === type);
     list.replaceChildren(...items.slice(0, shown).map(reviewCard));
+    list.scrollLeft = 0;
     if (moreBtn) moreBtn.hidden = items.length <= shown;
-    // «Читать полностью» только у текстов, которые не поместились
-    $$('.review', list).forEach((card) => {
-      card._more.hidden = card._text.scrollHeight <= card._text.clientHeight + 2;
-    });
+    if (nav) updateNav();
   };
+
+  // Карусель на главной: стрелки листают на ширину видимой области
+  const nav = list.classList.contains('reviews--carousel') && list.parentElement.querySelector('[data-carousel-nav]');
+  const count = nav && nav.querySelector('[data-carousel-count]');
+  function updateNav() {
+    const cards = list.children;
+    if (!cards.length) return;
+    const w = cards[0].getBoundingClientRect().width + 12;
+    const first = Math.round(list.scrollLeft / w) + 1;
+    const perView = Math.max(1, Math.floor((list.clientWidth + 12) / w));
+    const last = Math.min(cards.length, first + perView - 1);
+    count.textContent = `${first === last ? first : `${first}–${last}`} из ${cards.length}`;
+    nav.querySelector('[data-dir="-1"]').disabled = list.scrollLeft < 4;
+    nav.querySelector('[data-dir="1"]').disabled = list.scrollLeft + list.clientWidth > list.scrollWidth - 4;
+  }
+  if (nav) {
+    nav.addEventListener('click', (e) => {
+      const b = e.target.closest('[data-dir]');
+      if (b) list.scrollBy({ left: Number(b.dataset.dir) * list.clientWidth * 0.9, behavior: 'smooth' });
+    });
+    list.addEventListener('scroll', () => requestAnimationFrame(updateNav), { passive: true });
+    window.addEventListener('resize', updateNav);
+  }
 
   if (moreBtn) moreBtn.addEventListener('click', () => { shown += step; render(); });
   if (filters) filters.addEventListener('click', (e) => {

@@ -23,14 +23,14 @@
   <meta name="theme-color" content="#f1e9de">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=12">
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=20">
 </head>
 <body>
 
 <header class="header">
   <div class="container header__inner">
-    <a href="index.html" class="logo">GRACEIM <span>FITNESS</span></a>
+    <a href="index.html" class="logo"><span class="logo__main">GRACEIM <b>FITNESS</b></span><span class="logo__sub">Женское пространство</span></a>
     <nav class="nav" id="nav">
       <a href="lovefit.html">LOVE-FIT</a>
       <a href="chuvstvennaya.html">Чувственная</a>
@@ -40,40 +40,57 @@
       <a href="prices.html">Прайс</a>
       <a href="reviews.html">Отзывы</a>
     </nav>
-    <a class="btn btn--small btn--red header__cta" data-wa="Здравствуйте, Назина! Хочу узнать подробнее об услугах GRACEIM FITNESS">WhatsApp</a>
+    <a class="btn btn--small btn--red header__cta" data-wa="Здравствуйте, Назина! Хочу узнать подробнее об услугах GRACEIM FITNESS"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.2.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg><span>WhatsApp</span></a>
     <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span></button>
   </div>
 </header>
 
 <main>
 
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-lotus" viewBox="0 0 24 24"><path d="M12 19.5c-4.2 0-8-2-9-5.8 3.2-.2 6.3 1.2 9 4.1 2.7-2.9 5.8-4.3 9-4.1-1 3.8-4.8 5.8-9 5.8Z"/><path d="M12 17.8c-2.3-2.2-3.4-5-3.2-8.3 1.3.6 2.4 1.6 3.2 3 .8-1.4 1.9-2.4 3.2-3 .2 3.3-.9 6.1-3.2 8.3Z"/><path d="M12 12.5c-1-2.4-1-5 0-7.8 1 2.8 1 5.4 0 7.8Z"/></symbol>
+  <symbol id="i-talk" viewBox="0 0 24 24"><path d="M4.5 5.5h15v10h-9l-4.5 3.5v-3.5H4.5Z"/><path d="M8.5 10.5h7"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 19.5s-7.5-4.6-7.5-10.2A4.1 4.1 0 0 1 12 7a4.1 4.1 0 0 1 7.5 2.3c0 5.6-7.5 10.2-7.5 10.2Z"/></symbol>
+  <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 20.5c-3.6 0-6-2.6-6-5.9 0-4 3.2-6 4.1-10.1 2 1.8 3.1 3.9 3 6.3 1-.8 1.6-1.9 1.7-3.1 2 1.9 3.2 4.3 3.2 6.9 0 3.3-2.4 5.9-6 5.9Z"/></symbol>
+  <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3.5c3.3 4.2 6 7.6 6 11a6 6 0 0 1-12 0c0-3.4 2.7-6.8 6-11Z"/><path d="M9.2 14.8a2.9 2.9 0 0 0 2.8 2.7"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><path d="M2.5 9.5 12 5l9.5 4.5L12 14Z"/><path d="M6.5 11.6v4.6c3.2 2 7.8 2 11 0v-4.6"/><path d="M21.5 9.5v5"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12.2 2.7 2.6L16 9.5"/></symbol>
+</svg>
+
 <section class="hero">
-  <div class="container hero__grid">
-    <div class="ph hero__photo" data-label="Фото Назины · главный кадр"><img src="assets/photos/hero.jpg?v=2" alt="" loading="lazy" onerror="this.remove()"></div>
+  <div class="container hero__wrap">
+    <div class="veil-hero" aria-hidden="true"></div>
+    <div class="hero__photo"><img src="assets/photos/hero-fg.jpg?v=1" alt="Назина Каниева" fetchpriority="high"></div>
     <div class="hero__text">
-      <p class="eyebrow">GRACEIM FITNESS · Назина Каниева</p>
+      <p class="eyebrow">Назина Каниева · Астана</p>
       <h1 class="hero__title">А ты уверена, что знаешь, какая ты <em>на&nbsp;самом деле?</em></h1>
-      <p class="hero__lead">Тело. Психология. Чувственность. Женское здоровье.</p>
+      <p class="hero__lead">Тренировки, интимная гимнастика и&nbsp;психология для&nbsp;женщин. Офлайн, Кошкарбаева,&nbsp;48.</p>
       <div class="hero__actions">
         <a href="#directions" class="btn btn--red">Выбрать направление →</a>
-        <a class="btn btn--ghost" data-wa="Здравствуйте, Назина! Помогите, пожалуйста, подобрать программу">Подобрать со мной</a>
       </div>
-      <p class="hero__place">Офлайн · Астана, Кошкарбаева, 48</p>
+    </div>
+  </div>
+  <div class="container">
+    <div class="pillars">
+      <a class="pillar" href="lovefit.html"><svg class="ic"><use href="#i-lotus"/></svg><b>Тело</b><span>LOVE-FIT и интимная гимнастика</span></a>
+      <a class="pillar" href="psychology.html"><svg class="ic"><use href="#i-talk"/></svg><b>Психология</b><span>Консультации КПТ-психолога</span></a>
+      <a class="pillar" href="chuvstvennaya.html"><svg class="ic"><use href="#i-heart"/></svg><b>Чувственность</b><span>Программа «Чувственная»</span></a>
     </div>
   </div>
 </section>
 
 <section class="section section--tight" id="directions">
   <div class="container">
-    <div class="section-head">
-      <h2 class="h2">Выбери своё направление</h2>
+    <div class="section-head center">
+      <h2 class="h2">Выбери своё <em>направление</em></h2>
+      <p class="lead">Тело. Психология. Чувственность. Женское здоровье.</p>
     </div>
     <div class="dirs">
-      <a class="dir" href="lovefit.html"><div class="ph " data-label="Фото · LOVE-FIT"><img src="assets/photos/lovefit.jpg" alt="" loading="lazy" onerror="this.remove()"></div><div class="dir__body"><h3>LOVE-FIT</h3><p>Тело и пластика</p><span class="dir__price">от 40 000 ₸</span><span class="dir__more">Подробнее →</span></div></a>
-      <a class="dir" href="chuvstvennaya.html"><div class="ph " data-label="Фото · Чувственная"><img src="assets/photos/chuvstvennaya.jpg" alt="" loading="lazy" onerror="this.remove()"></div><div class="dir__body"><h3>Чувственная</h3><p>8 встреч с собой</p><span class="dir__price">от 120 000 ₸</span><span class="dir__more">Подробнее →</span></div></a>
-      <a class="dir" href="intimate.html"><div class="ph " data-label="Фото · Интимная гимнастика"><img src="assets/photos/intimate.jpg" alt="" loading="lazy" onerror="this.remove()"></div><div class="dir__body"><h3>Интимная гимнастика</h3><p>Здоровье тазового дна</p><span class="dir__price">от 30 000 ₸</span><span class="dir__more">Подробнее →</span></div></a>
-      <a class="dir" href="psychology.html"><div class="ph " data-label="Фото · Психология"><img src="assets/photos/psychology.jpg" alt="" loading="lazy" onerror="this.remove()"></div><div class="dir__body"><h3>Психология</h3><p>Внутренняя опора</p><span class="dir__price">от 20 000 ₸</span><span class="dir__more">Подробнее →</span></div></a>
-      <a class="dir dir--wide" href="training.html"><div class="ph " data-label="Фото · Обучение тренеров"><img src="assets/photos/training.jpg" alt="" loading="lazy" onerror="this.remove()"></div><div class="dir__body"><h3>Обучение тренеров</h3><p>Освой профессию и начни свою практику. Онлайн или офлайн.</p><span class="dir__price">от 1 500 000 ₸</span><span class="dir__more">Подробнее →</span></div></a>
+      <a class="dir" href="lovefit.html"><img src="assets/photos/lovefit.jpg" alt="" loading="lazy"><div class="dir__body"><h3>LOVE-FIT</h3><p>Тело и пластика</p><span class="dir__more">Подробнее →</span></div></a>
+      <a class="dir" href="chuvstvennaya.html"><img src="assets/photos/chuvstvennaya.jpg" alt="" loading="lazy"><div class="dir__body"><h3>Чувственная</h3><p>8 встреч с собой</p><span class="dir__more">Подробнее →</span></div></a>
+      <a class="dir" href="intimate.html"><img src="assets/photos/intimate.jpg" alt="" loading="lazy"><div class="dir__body"><h3>Интимная гимнастика</h3><p>Здоровье тазового дна</p><span class="dir__more">Подробнее →</span></div></a>
+      <a class="dir" href="psychology.html"><img src="assets/photos/psychology.jpg" alt="" loading="lazy"><div class="dir__body"><h3>Психология</h3><p>Внутренняя опора</p><span class="dir__more">Подробнее →</span></div></a>
+      <a class="dir dir--wide" href="training.html"><img src="assets/photos/training.jpg" alt="" loading="lazy"><div class="dir__body"><h3>Обучение тренеров</h3><p>Освой профессию и начни свою практику. Онлайн или офлайн</p><span class="dir__more">Подробнее →</span></div></a>
     </div>
     <p class="center prices-link"><a href="prices.html">Весь прайс-лист →</a></p>
   </div>
@@ -81,23 +98,30 @@
 
 <section class="section section--tight">
   <div class="container">
+    <div class="section-head center">
+      <h2 class="h2">С чего хочешь <em>начать?</em></h2>
+      <p class="lead">Выбери, что для тебя сейчас важнее, — подскажу направление.</p>
+    </div>
     <div class="chooser" id="chooser">
-      <h2 class="h2">Что ты хочешь изменить в своей жизни?</h2>
       <div class="chooser__opts" role="group" aria-label="Выбери запрос">
-        <button type="button" class="chip-btn chip-btn--dark" data-choice="body">Тело</button>
-        <button type="button" class="chip-btn chip-btn--dark" data-choice="sensual">Чувственность</button>
-        <button type="button" class="chip-btn chip-btn--dark" data-choice="health">Здоровье</button>
-        <button type="button" class="chip-btn chip-btn--dark" data-choice="inner">Внутреннее состояние</button>
-        <button type="button" class="chip-btn chip-btn--dark" data-choice="career">Новая профессия</button>
+        <button type="button" class="tile" data-choice="body"><svg class="ic"><use href="#i-lotus"/></svg>Тело</button>
+        <button type="button" class="tile" data-choice="sensual"><svg class="ic"><use href="#i-flame"/></svg>Чувствен&shy;ность</button>
+        <button type="button" class="tile" data-choice="health"><svg class="ic"><use href="#i-drop"/></svg>Женское здоровье</button>
+        <button type="button" class="tile" data-choice="inner"><svg class="ic"><use href="#i-talk"/></svg>Внутренняя опора</button>
+        <button type="button" class="tile" data-choice="career"><svg class="ic"><use href="#i-cap"/></svg>Новая профессия</button>
       </div>
-      <div class="chooser__result" aria-live="polite">
-        <p class="eyebrow eyebrow--light">Тебе подойдёт</p>
-        <h3 class="chooser__title" id="chooserTitle"></h3>
-        <p id="chooserText"></p>
-        <p class="chooser__price" id="chooserPrice"></p>
-        <div class="hero__actions">
-          <a class="btn btn--light" id="chooserMore" href="#">Подробнее →</a>
-          <a class="btn btn--line btn--line-light" id="chooserWa" data-wa="">Записаться</a>
+      <div class="chooser__card" aria-live="polite">
+        <div class="chooser__photo"><img id="chooserImg" src="assets/photos/lovefit.jpg" alt=""></div>
+        <div class="chooser__text">
+          <p class="eyebrow">Тебе подойдёт</p>
+          <h3 class="chooser__title" id="chooserTitle"></h3>
+          <p id="chooserText"></p>
+          <ul class="ticks" id="chooserPoints"></ul>
+          <p class="chooser__price" id="chooserPrice"></p>
+          <div class="hero__actions">
+            <a class="btn btn--red" id="chooserMore" href="#">Узнать о программе →</a>
+            <a class="btn btn--ghost" id="chooserWa" data-wa="">Записаться</a>
+          </div>
         </div>
       </div>
     </div>
@@ -106,25 +130,45 @@
 
 <section class="section section--panel" id="about">
   <div class="container about">
-    <div class="ph about__photo" data-label="Фото Назины · «Я — настоящая»"><img src="assets/photos/about.jpg" alt="" loading="lazy" onerror="this.remove()"></div>
+    <div class="about__photo"><img src="assets/photos/about.jpg" alt="Назина Каниева" loading="lazy"></div>
     <div class="about__text">
       <p class="eyebrow">Обо мне</p>
-      <h2 class="h2">Я не учу женщин быть идеальными. Я помогаю им возвращаться к себе.</h2>
-      <p class="muted">Назина Каниева · основатель GRACEIM FITNESS · КПТ-психолог · тренер · автор женских программ</p>
-      <p>Я верю, что тело и психика не существуют отдельно друг от друга. Поэтому в моём подходе соединяются движение, работа с телом, психология и внутренняя опора — гармония души, тела и разума.</p>
+      <h2 class="h2">Я не учу женщин быть идеальными. Я помогаю им <em>возвращаться к&nbsp;себе.</em></h2>
+      <p>Можно быть сильной, успешной, заботливой — и однажды заметить, что за всеми ролями пропали свои желания, лёгкость, ощущение собственного тела.</p>
+      <div class="bio">
+        <p class="bio__name">Назина Каниева</p>
+        <p>Основатель GRACEIM FITNESS<br>КПТ-психолог · тренер<br>Автор программ LOVE-FIT и «Чувственная»</p>
+      </div>
+      <p>Я верю, что тело и психика не существуют отдельно друг от друга. Поэтому на моих занятиях соединяются движение, работа с телом и психология.</p>
       <blockquote class="quote">Тебе не нужно становиться другой женщиной, чтобы полюбить себя. Тебе важно познакомиться с той, которая уже есть внутри тебя.</blockquote>
+      <div class="hero__actions"><a class="btn btn--red" data-wa="Здравствуйте, Назина! Хочу с вами познакомиться и подобрать программу">Написать Назине →</a></div>
     </div>
   </div>
 </section>
 
-<section class="section">
+<section class="section" id="reviews">
   <div class="container">
-    <div class="section-head">
+    <div class="section-head center">
       <p class="eyebrow">Отзывы</p>
-      <h2 class="h2">Что пишут ученицы</h2>
+      <h2 class="h2">Что пишут <em>ученицы</em></h2>
+      <p class="lead">Сообщения из нашего чата, слово в слово. Под каждым — целый текст и скриншот.</p>
     </div>
-    <div class="reviews" data-reviews data-type="all" data-limit="3"></div>
-    <div class="center"><a class="btn btn--ghost" href="reviews.html">Все отзывы →</a></div>
+    <div class="review-filters" data-reviews-filters role="group" aria-label="Отзывы по направлениям">
+      <button type="button" class="chip-btn is-active" data-filter="all">Все отзывы</button>
+      <button type="button" class="chip-btn" data-filter="train">Тренировки</button>
+      <button type="button" class="chip-btn" data-filter="psy">Психология</button>
+      <button type="button" class="chip-btn" data-filter="live">Эфиры и встречи</button>
+    </div>
+    <div class="reviews reviews--carousel" data-reviews data-type="all"></div>
+    <div class="carousel-nav" data-carousel-nav>
+      <button type="button" class="carousel-nav__btn" data-dir="-1" aria-label="Предыдущие отзывы">‹</button>
+      <span class="carousel-nav__count" data-carousel-count></span>
+      <button type="button" class="carousel-nav__btn" data-dir="1" aria-label="Следующие отзывы">›</button>
+    </div>
+    <div class="center">
+      <a class="btn btn--ghost" href="reviews.html">Все отзывы и видео →</a>
+      <p class="reviews-ig"><a href="#" data-ig-reviews target="_blank" rel="noopener">Ещё отзывы — в актуальных Instagram @graceimfitness →</a></p>
+    </div>
   </div>
 </section>
 
@@ -152,9 +196,10 @@
 
 </main>
 
+<div class="veil" aria-hidden="true"></div>
 <footer class="footer">
   <div class="container footer__inner">
-    <a href="index.html" class="logo logo--light">GRACEIM <span>FITNESS</span></a>
+    <a href="index.html" class="logo logo--light"><span class="logo__main">GRACEIM <b>FITNESS</b></span><span class="logo__sub">Женское пространство</span></a>
     <a href="#" data-ig target="_blank" rel="noopener">Instagram @graceimfitness</a>
     <a href="privacy.html">Политика конфиденциальности</a>
     <a href="terms.html">Условия использования</a>
@@ -163,14 +208,11 @@
 </footer>
 
 <div class="sticky-bar" id="stickyBar">
-  <div class="sticky-bar__text"><b>GRACEIM FITNESS</b>Подберу программу в WhatsApp</div>
+  <div class="sticky-bar__text"><b>GRACEIM FITNESS</b>Подберу программу в&nbsp;WhatsApp</div>
   <a href="prices.html" class="btn btn--line">Прайс</a>
   <a class="btn btn--red" data-wa="Здравствуйте, Назина! Хочу узнать подробнее об услугах">Написать</a>
 </div>
 
-<a class="wa-float" data-wa="Здравствуйте, Назина! Хочу узнать подробнее об услугах" aria-label="Написать в WhatsApp">
-  <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.2.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
-</a>
 
 <dialog class="shot" id="shot" aria-label="Скриншот отзыва">
   <button type="button" class="shot__close" id="shotClose" aria-label="Закрыть">✕</button>
@@ -190,7 +232,7 @@
   </div>
 </div>
 
-<script src="reviews.js?v=12"></script>
-<script src="script.js?v=12"></script>
+<script src="reviews.js?v=20"></script>
+<script src="script.js?v=20"></script>
 </body>
 </html>

@@ -10,7 +10,7 @@ Framework Preset — **Other**, Build Command и Output Directory оставит
 
 ## Страницы
 
-- `index.html` — главная: направления, подбор «Что ты хочешь изменить?», обо мне, 3 отзыва
+- `index.html` — главная: первый экран, направления, подбор «С чего хочешь начать?» (данные — `CHOOSER` в `script.js`), обо мне, карусель отзывов
 - `lovefit.html`, `chuvstvennaya.html`, `intimate.html`, `psychology.html`, `training.html` — направления: сверху суть, цены и запись, ниже подробности
 - `reviews.html` — все отзывы, `prices.html` — прайс и вопросы
 
@@ -19,20 +19,29 @@ Framework Preset — **Other**, Build Command и Output Directory оставит
 ## Фото и видео
 
 Фото Назины лежат в `assets/photos/` (до 1400 px по длинной стороне). Чтобы заменить — положите файл с тем же именем:
-`hero.jpg` (главный кадр), `about.jpg` (обо мне), `lovefit.jpg`, `chuvstvennaya.jpg`, `intimate.jpg`, `psychology.jpg`, `training.jpg`,
+`hero.jpg` (главный кадр — исходник), `about.jpg` (обо мне), `lovefit.jpg`, `chuvstvennaya.jpg`, `intimate.jpg`, `psychology.jpg`, `training.jpg`,
 `gallery-1…4.jpg` (галерея «Атмосфера» на странице «Чувственная»).
 
 Видео в `assets/video/` — без звука, по кругу, H.264 720×1280:
 `lovefit.mp4` (верх страницы LOVE-FIT) и `chuvstvennaya.mp4` (галерея «Чувственной»), к каждому `-poster.jpg` — первый кадр.
+`trainer.jpg` — тренажёр-экспандер на странице интимной гимнастики.
+На главной показывается Назина без фона: `hero-fg.jpg` + маска `hero-mask.png`, за ней висит ткань. Их делает из `hero.jpg` скрипт `tools/cutout.ps1` (запуск: `powershell -ExecutionPolicy Bypass -File tools/cutout.ps1`). Работает только для снимка на ровном светлом фоне — после замены `hero.jpg` запустите его и проверьте край волос.
 Исходники клиентки — в `_private/media/` (в git не попадают).
+
+## Бархатные вуали
+
+SVG-картинки в `assets/`, каждая нарисована под своё место и не растягивается:
+`veil-hero.svg` (складка справа на первом экране главной), `veil-velvet.svg` (складка в блоке «Проблемы» на интимной гимнастике),
+`veil-footer-m.svg` / `veil-footer-d.svg` (волна перед подвалом на всех страницах — телефон / компьютер).
+Их рисует `tools/veils.py`: поменяйте цвета или форму там и запустите `python tools/veils.py`.
 
 ## Где что менять
 
 - **WhatsApp, телефон, Instagram, позиции LOVE-FIT** — объект `CONFIG` в начале `script.js`.
-- **Отзывы** — `reviews.js`, скриншоты в `assets/reviews/rv-<имя>.jpg`.
+- **Отзывы** — `reviews.js`: `quote` — короткая фраза на карточке, `text` — весь отзыв; скриншоты в `assets/reviews/rv-<имя>.jpg`.
 - **Цены и тексты** — в файле нужной страницы; цены также в `prices.html` и в карточках на `index.html`.
 
-После правок CSS или JS поднимите версию во всех `.html` (`?v=12` → `?v=13`), чтобы у посетителей не остался старый кеш.
+После правок CSS или JS поднимите версию во всех `.html` (`?v=20` → `?v=21`), чтобы у посетителей не остался старый кеш.
 
 ## Домен, иконки, документы
 
